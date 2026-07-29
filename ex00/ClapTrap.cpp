@@ -6,7 +6,7 @@
 /*   By: jhvalenc <jhvalenc@student.42urduliz.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/15 17:31:42 by jhvalenc          #+#    #+#             */
-/*   Updated: 2026/07/17 14:26:58 by jhvalenc         ###   ########.fr       */
+/*   Updated: 2026/07/29 15:57:27 by jhvalenc         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ ClapTrap::ClapTrap() : _hitPoints(10), _energyPoints(10), _attackDamage(0)
 
 ClapTrap::ClapTrap(std::string name) : _name(name), _hitPoints(10), _energyPoints(10), _attackDamage(0)
 {
-    std::cout << "ClapTrap" << this->_name << " is born" << "\n";
+    std::cout << "ClapTrap " << this->_name << " is born" << "\n";
 }
 
 ClapTrap::ClapTrap(const ClapTrap& other)

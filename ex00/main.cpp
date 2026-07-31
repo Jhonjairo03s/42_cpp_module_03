@@ -6,7 +6,7 @@
 /*   By: jhvalenc <jhvalenc@student.42urduliz.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/17 14:29:05 by jhvalenc          #+#    #+#             */
-/*   Updated: 2026/07/29 16:07:40 by jhvalenc         ###   ########.fr       */
+/*   Updated: 2026/07/31 10:53:25 by jhvalenc         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,5 @@ int main(void)
     robot.takeDamage(20);
 
     robot.attack("Enemigo imaginario");
-
-    std::cout << "END" << "\n";
     return (0);
 }
